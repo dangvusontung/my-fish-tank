@@ -53,6 +53,8 @@ Trong **Quản lý → Nhật ký**, nút **Tua 30 ngày** cho phép thử vòng
 
 ## Kiểm tra và đóng gói
 
+Xem [các ca kiểm thử Flutter](test/) trước khi chạy bộ kiểm thử.
+
 ```sh
 flutter analyze
 flutter test
